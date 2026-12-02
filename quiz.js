@@ -24,7 +24,7 @@ const quizQuestions = [
 
 function runQuiz() {
 
-    // Ask User Details
+
     let name = prompt("Enter Your Name:");
 
     if (name === null || name.trim() === "") {
@@ -74,7 +74,6 @@ function runQuiz() {
         }
     }
 
-    // Final Result
     alert(
         "QUIZ COMPLETED!\n\n" +
         "Name: " + name.trim() +
