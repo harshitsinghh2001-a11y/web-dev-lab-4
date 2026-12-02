@@ -82,6 +82,4 @@ function runQuiz() {
         " / " + quizQuestions.length
     );
 }
-
-// Run Quiz
 runQuiz();
