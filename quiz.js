@@ -40,13 +40,12 @@ function runQuiz() {
         return;
     }
 
-    // Welcome Message
     alert("Welcome " + name.trim() + "!\nYour Age: " + age);
 
-    // Initialize Score
+
     let score = 0;
 
-    // Start Quiz
+
     for (let i = 0; i < quizQuestions.length; i++) {
 
         let userAnswer = prompt(
